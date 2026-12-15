@@ -24,7 +24,7 @@
 |---|---|
 | **Cloud & hosting** | Deploying, running and securing infrastructure |
 | **Cybersecurity** | Hardening, analysis, and both offensive and defensive fundamentals |
-| **Reverse engineering** | Taking software apart to understand what it actually does |
+| **Reverse engineering** | Taking software apart to understand what it actually does. I believe software should be open, so I share what I learn and build in public |
 | **Homelab** | Self-hosting and testing ideas on my own hardware |
 | **AI** | Agent workflows, local models, and optimizing token usage and cost |
 
